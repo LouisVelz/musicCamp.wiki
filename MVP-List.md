@@ -22,16 +22,9 @@ musicCamp is a bandcamp clone. bandcamp is a platform that allows artists to upl
     * Style page "make it look better"
 7. ### Production README and final touches (06/12/20) 1 day
     *Production readme and final touches
-8. ### Purchase Songs and Follows
+8. ### Bonus: Purchase Songs and Follows
     * Only if previews items are completed
     * Allow logged in users to enter paying information
     * Content is available for users to download once payment is completed
     * Users can follow artist
     * Followed artists will be saved to a list of followed artists
-
-
-
-
-
-Bonus: Purchase songs
-Bonus: Follows
