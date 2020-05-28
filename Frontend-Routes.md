@@ -17,13 +17,16 @@ Components enclosed in React-Router Switch and the path that will make them rend
   + UserIndex
     + AlbumIndex
       + SongIndex
+        + SongIndexItem
 + /users/:userId
   + ArtistComponent (artist show)
     + AlbumIndex
       + SongIndex
+        + SongIndexItem
 + /albums/:albumId
   + AlbumComponent (album show)
     + SongIndex
+      + SongIndexItem
 + /songs/:songId
   + SongComponent (song show)
 + /albums/new
