@@ -43,3 +43,6 @@
 ### **Genres**
 + GET /api/genres
   + returns relevant albums, artists, songs belonging to that genre
+
+### **Bonus**
++ There can be more routes directing to other pages like bandcamp weekly, selling right now, bandcamp daily and others
