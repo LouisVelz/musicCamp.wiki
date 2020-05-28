@@ -91,6 +91,9 @@
   ui: {
      loading: true/false
   },
+  modal: {
+     open: true/false
+  },
   errors: {
      login: ["Incorrect username/password combination"],
      upload: ["album/song title can't be blank"]
